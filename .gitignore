@@ -1,0 +1,4 @@
+# Your own prompts and answers, code maps, and Python leftovers stay on the PC
+results/
+graphs/
+__pycache__/
