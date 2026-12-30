@@ -56,6 +56,8 @@ You need a Windows PC, [Python 3](https://www.python.org/downloads/), [Node.js](
 
 Each answer is saved in its own folder inside `one-prompt\results`. For more help, read the [One Prompt guide](guides/guide-one-prompt.md).
 
+If you see an error, look it up in [Errors and how to fix them](TROUBLESHOOTING.md).
+
 ## Keep it free
 
 - Do not add other providers or API keys in OmniRoute. Some of them charge money.
@@ -74,9 +76,10 @@ Normal prompts go only to the AI on your PC. Prompts that start with `claude:` g
 ## What is in this repository
 
 ```text
-one-prompt/       the tool: ask.py, Ask.bat and Modelfile
-guides/           the two beginner guides
-gemini-handoff/   notes for continuing this project with another AI assistant
+one-prompt/          the tool: ask.py, Ask.bat and Modelfile
+TROUBLESHOOTING.md   common errors and how to fix them
+guides/              the two beginner guides
+gemini-handoff/      notes for continuing this project with another AI assistant
 ```
 
 If you change `ask.py`, run its self-check from the `one-prompt` folder:
